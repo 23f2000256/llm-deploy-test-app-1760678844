@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Greeting Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .card {
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="card" style="width: 300px;">
+        <h1 id="greeting">Hello from LLM!</h1>
+    </div>
+    <script>
+        // Check if #greeting element exists
+        if (!document.getElementById('greeting')) {
+            console.error('Error: #greeting element not found');
+            alert('Error: #greeting element not found');
+        } else {
+            console.log('Page loaded successfully');
+        }
+    </script>
+</body>
+</html>
